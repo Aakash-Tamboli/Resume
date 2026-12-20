@@ -9,21 +9,34 @@ Projects
 
 Experience
 ---
+    Company:
+        * C:\Users\Aakash\Desktop\resume\Company-Work-Description
+
 Cozmotec:
-    RP
+    RP:
+    * On board two clients on Saas Project where handled two modules, such as Timesheet and invoice my own
+    * Worked on Form builder
+
 
     CB:
         * Migrated Stage Dump to Prod and resolve version issue in postrgess (15 vs 18) and save 
         * Fixed Parallel Refresh token issue with multiple tabs by applying transaction
         * Fixed Client Auto logout issue by fixing Cookie domain problem.
-        * 
+        * Token Optimization through Project Context Technique
+        * Retroactive and progressive based commission flow
+        * Solved overlapping cron problem by hot fix (introduces batched detection) and for other project deploy one scheduler service for
+        * Migrated 5 years data into CRM for aml from sage data
+        * solves automation unknown failure by implement db logging and  cleanup policy
+        * Integrated outlook email with CB CRM
+        * Email Builder (Tiny micee), Implemented signature creation feature using tinymicee
 
-    ILS(Learning System)
+    ILS(Learning System):
+        *
 
 
 
 NGTS:
-    Reffer to current and truncate
+    Reffer to current and truncate highlisht what  you build and what problem you solved
 
 
 
@@ -31,9 +44,28 @@ NGTS:
 
 Skills
 ---
+Token Optmized Prompt
+Data Protection & Privacy (PII,PHI)
+Automation (Reffer cursor rules such as Pipeline based where each pipline has stages, each stage is representing one testcase, there initstatge, PREFIX based .env variable, each pipline is either using shared or their respective .env variable, - Track time for each step so that we can optmize our optimmzation
+Pipline uses resulable component so that other piple can also use if it wants)
+In Automation read emails and appropriatly implement
+Claude
+
+
 
 
 Education
 ---
 
 
+
+
+
+Anvesh Bhaiya suggestion for sale
+Resume trick from easy snippet (https://youtube.com/shorts/tKGEhaXArIU?si=W-YNRyE5LqnHGrtQ)
+
+
+
+
+
+AML HQ

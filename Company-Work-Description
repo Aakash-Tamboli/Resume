@@ -1,0 +1,33 @@
+**Formula:** Accomplished **[X]** as measured by **[Y]** by doing **[Z]**
+
+_(All numbers are placeholders. Replace them with your own tested results.)_
+
+**AI / ML**
+
+1. ❌ Built a RAG chatbot.
+   ✅ Improved answer accuracy from 40% to 78% on 50 test questions by adding a reranking step.
+2. ❌ Worked on making the LLM faster.
+   ✅ Reduced LLM response time from 8s to 3s by caching repeated queries with Redis.
+3. ❌ Improved chatbot prompts.
+   ✅ Cut hallucinated answers from 22% to 9% on a 100-question test set by adding source-grounded prompts.
+4. ❌ Worked on document search.
+   ✅ Increased retrieval hit rate from 61% to 84% by tuning chunk size and overlap.
+
+**DevOps / Git** 5. ❌ Made a CI/CD pipeline.
+✅ Reduced deployment time from 20 min to 6 min by automating builds with GitHub Actions. 6. ❌ Made a Git workflow for the team.
+✅ Cut merge conflicts from ~5/week to ~1/week across a 4-person team by introducing feature branches and PR reviews. 7. ❌ Used Docker for the project.
+✅ Reduced environment setup time from 2 hours to 15 minutes by containerizing the app with Docker. 8. ❌ Added tests to the pipeline.
+✅ Decreased failed releases from 4 to 1 per month by adding automated tests to the CI pipeline.
+
+**Backend / Web** 9. ❌ Optimized the database.
+✅ Lowered API response time from 900ms to 250ms by adding indexing and query optimization. 10. ❌ Improved website performance.
+✅ Reduced page load time by 40% (3.2s to 1.9s) by compressing images and lazy loading. 11. ❌ Built a scalable backend.
+✅ Handled 500+ requests/minute with zero downtime in load testing by adding rate limiting and connection pooling.
+
+**Automation / General** 12. ❌ Wrote a Python script for reports.
+✅ Saved ~5 hours/week of manual reporting by automating data collection with a Python script. 13. ❌ Added logging to the app.
+✅ Cut bug-report resolution time from 3 days to 1 day by adding structured logging and error alerts.
+
+**What changed:** the ❌ lines say only what you did. The ✅ lines add how much (the number) and how (the method).
+
+Only use a ✅ line if you actually measured it. Tell me your real project and I'll help you pick what to measure.
